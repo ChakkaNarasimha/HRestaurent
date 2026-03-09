@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <!-- SEO Meta -->
+  <title>Sri Lakshmi Sai Haritha Restaurant | Best Andhra Meals in Podili</title>
+  <meta name="description" content="Enjoy authentic Andhra meals and unlimited dining at Sri Lakshmi Sai Haritha Restaurant in Podili, Prakasam District. Located opposite AMC Check Post on Main Road. Call +91 94410 76646.">
+  <meta name="keywords" content="Best restaurant in Podili, Unlimited meals Podili, Andhra meals restaurant Podili, Restaurants near Podili main road, Best food in Prakasam district">
+  <!-- Schema markup (basic local business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Sri Lakshmi Sai Haritha Restaurant",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Opp AMC Check Post, Main Road",
+      "addressLocality": "Podili",
+      "addressRegion": "Prakasam District",
+      "addressCountry": "IN",
+      "postalCode": "523240"
+    },
+    "telephone": "+919441076646",
+    "servesCuisine": "Andhra, Indian",
+    "priceRange": "$$",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "closes": "23:00"
+    }]
+  }
+  </script>
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- AOS (Animate on scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFF8E7;  /* cream */
+      color: #1C1C1C;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* color variables */
+    :root {
+      --primary: #8B0000;
+      --secondary: #F4B400;
+      --bg-cream: #FFF8E7;
+      --charcoal: #1C1C1C;
+    }
+
+    /* glassmorphism & soft shadows */
+    .glass-card {
+      background: rgba(255, 248, 235, 0.75);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-radius: 28px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.03);
+      border: 1px solid rgba(255,255,240,0.5);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 24px;
+    }
+
+    /* sticky nav */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 248, 231, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+      padding: 0.7rem 0;
+    }
+
+    .nav-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+    .logo span {
+      color: var(--charcoal);
+      font-size: 0.8rem;
+      display: block;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.2rem;
+    }
+    .nav-links a {
+      color: var(--charcoal);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    /* floating action buttons */
+    .float-btns {
+      position: fixed;
+      bottom: 24px;
+      right: 20px;
+      z-index: 99;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .float-btn {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 22px rgba(139,0,0,0.25);
+      font-size: 1.6rem;
+      transition: 0.2s;
+      border: 2px solid white;
+    }
+    .float-btn.whatsapp {
+      background: #25D366;
+    }
+    .float-btn.directions {
+      background: #1C1C1C;
+    }
+    .float-btn:hover {
+      transform: scale(1.08);
+    }
+
+    /* hero */
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(135deg, rgba(0,0,0,0.55), rgba(0,0,0,0.2)), url('https://images.pexels.com/photos/674574/pexels-photo-674574.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      border-radius: 0 0 40px 40px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .hero-content {
+      color: white;
+      max-width: 700px;
+      padding: 2rem 1.5rem;
+      background: rgba(0,0,0,0.2);
+      border-radius: 40px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      line-height: 1.1;
+      color: white;
+      text-shadow: 0 4px 18px rgba(0,0,0,0.5);
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin: 1rem 0 1.8rem;
+      font-weight: 300;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 2px solid transparent;
+      transition: 0.15s;
+      box-shadow: 0 12px 22px -8px rgba(0,0,0,0.2);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+      box-shadow: none;
+    }
+    .btn-sm {
+      padding: 0.5rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin-top: 2.5rem;
+    }
+    .highlights span {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(4px);
+      padding: 0.5rem 1.2rem;
+      border-radius: 60px;
+      font-weight: 400;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255,255,240,0.3);
+    }
+
+    /* sections */
+    section {
+      margin: 5rem 0;
+    }
+    .section-title {
+      font-size: 2.3rem;
+      margin-bottom: 2rem;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 0;
+      width: 70px;
+      height: 5px;
+      background: var(--secondary);
+      border-radius: 12px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    .about-grid img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 32px;
+      box-shadow: 0 30px 35px -20px rgba(0,0,0,0.15);
+    }
+    .about-imgs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    /* menu cards */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .menu-card {
+      background: white;
+      border-radius: 28px;
+      padding: 1.2rem 1rem;
+      box-shadow: 0 15px 30px -12px rgba(0,0,0,0.07);
+      transition: all 0.25s;
+      border: 1px solid #f5e9d9;
+      text-align: center;
+    }
+    .menu-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 28px 38px -12px rgba(139,0,0,0.15);
+    }
+    .menu-category {
+      font-size: 1.6rem;
+      color: var(--primary);
+      margin: 2rem 0 0.5rem;
+      font-weight: 600;
+    }
+    .menu-item-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    .menu-price {
+      color: var(--primary);
+      font-weight: 700;
+      margin-top: 0.3rem;
+    }
+
+    /* gallery grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+    }
+    .gallery-item {
+      border-radius: 28px;
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      box-shadow: 0 16px 26px -12px rgba(0,0,0,0.1);
+      transition: 0.3s ease;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    /* features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+    .feature-icon {
+      background: var(--primary);
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+      color: white;
+      font-size: 2rem;
+      box-shadow: 0 20px 28px -12px var(--primary);
+    }
+
+    /* reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.8rem;
+    }
+    .review-card {
+      background: white;
+      border-radius: 32px;
+      padding: 1.8rem 1.2rem;
+      box-shadow: 0 12px 28px -8px rgba(0,0,0,0.05);
+    }
+    .stars {
+      color: var(--secondary);
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    /* contact row */
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      background: var(--charcoal);
+      color: white;
+      border-radius: 48px;
+      padding: 2.5rem 2rem;
+      gap: 2rem;
+      align-items: center;
+    }
+    .contact-info {
+      flex: 2;
+    }
+    .contact-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .map-placeholder {
+      background: #ddd;
+      height: 220px;
+      border-radius: 32px;
+      background: url('https://maps.googleapis.com/maps/api/staticmap?center=Podili,Prakasam+District&zoom=14&size=600x300&markers=color:red%7COpp+AMC+Check+Post+Main+Road+Podili&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8') center/cover no-repeat;
+      box-shadow: 0 25px 35px -14px black;
+    }
+
+    /* footer */
+    .footer {
+      background: #1C1C1C;
+      color: #eee;
+      padding: 3rem 0 2rem;
+      border-radius: 48px 48px 0 0;
+      margin-top: 5rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 2rem;
+    }
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    .social-icons {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 1.6rem;
+    }
+
+    /* mobile first adjustments */
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 2rem; }
+      .about-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; } /* keep it minimal, but functional */
+      .btn-group .btn { padding: 0.7rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky navigation (simplified) -->
+  <div class="sticky-nav">
+    <div class="container nav-flex">
+      <div class="logo">SRI LAKSHMI SAI HARITHA <span>RESTAURANT</span></div>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating buttons -->
+  <div class="float-btns">
+    <a href="tel:+919441076646" class="float-btn"><i class="fas fa-phone-alt"></i></a>
+    <a href="https://wa.me/919441076646" class="float-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://maps.google.com/?q=Opp+AMC+Check+Post+Main+Road+Podili+Prakasam+523240" class="float-btn directions"><i class="fas fa-location-dot"></i></a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" style="margin-top: -60px; padding-top: 60px;">
+    <div class="container hero-content" data-aos="fade-up">
+      <h1>Sri Lakshmi Sai Haritha Restaurant</h1>
+      <p>Authentic Andhra Meals & Unlimited Dining Experience in Podili</p>
+      <div class="btn-group">
+        <a href="tel:+919441076646" class="btn"><i class="fas fa-phone-alt"></i> Call Now</a>
+        <a href="https://maps.google.com/?q=Opp+AMC+Check+Post+Main+Road+Podili+Prakasam+523240" class="btn btn-outline"><i class="fas fa-map-pin"></i> Get Directions</a>
+        <a href="#menu" class="btn btn-outline"><i class="fas fa-utensils"></i> View Menu</a>
+      </div>
+      <div class="highlights">
+        <span>✔ Unlimited Andhra Meals</span>
+        <span>✔ Authentic Local Flavors</span>
+        <span>✔ Family Friendly</span>
+        <span>✔ Main Road Location</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title">About Us</h2>
+    <div class="about-grid">
+      <div>
+        <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">Sri Lakshmi Sai Haritha Restaurant is a well-known dining destination in Podili offering authentic Andhra-style meals and unlimited dining experiences. Located opposite the AMC Check Post on the main road, the restaurant welcomes families, travelers, and food lovers looking for delicious traditional food in a comfortable setting.</p>
+        <div class="about-imgs">
+          <img src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dining area" loading="lazy">
+          <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Meal plate" loading="lazy">
+          <img src="https://images.pexels.com/photos/3984316/pexels-photo-3984316.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Restaurant exterior" loading="lazy" style="grid-column: span 2;">
+        </div>
+      </div>
+      <div>
+        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Andhra thali" style="height: 400px; width: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu Section -->
+  <section id="menu" class="container" data-aos="fade-up">
+    <h2 class="section-title">Our Menu</h2>
+    <!-- Veg Meals -->
+    <div class="menu-category"><i class="fas fa-leaf" style="color: #8B0000;"></i> Veg Meals</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-item-title">Unlimited Andhra Meals</div><div class="menu-price">₹120</div></div>
+      <div class="menu-card"><div class="menu-item-title">Special Veg Meals</div><div class="menu-price">₹150</div></div>
+    </div>
+    <!-- Biryani -->
+    <div class="menu-category"><i class="fas fa-utensils"></i> Biryani</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-item-title">Chicken Biryani</div><div class="menu-price">₹220</div></div>
+      <div class="menu-card"><div class="menu-item-title">Mutton Biryani</div><div class="menu-price">₹320</div></div>
+    </div>
+    <!-- Curries (non-veg) -->
+    <div class="menu-category"><i class="fas fa-drumstick-bite"></i> Curries</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-item-title">Chicken Curry</div><div class="menu-price">₹180</div></div>
+      <div class="menu-card"><div class="menu-item-title">Mutton Curry</div><div class="menu-price">₹260</div></div>
+    </div>
+    <!-- Tiffins -->
+    <div class="menu-category"><i class="fas fa-mug-hot"></i> Tiffins</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-item-title">Dosa</div><div class="menu-price">₹50</div></div>
+      <div class="menu-card"><div class="menu-item-title">Idli</div><div class="menu-price">₹40</div></div>
+      <div class="menu-card"><div class="menu-item-title">Upma</div><div class="menu-price">₹40</div></div>
+    </div>
+    <!-- Drinks -->
+    <div class="menu-category"><i class="fas fa-glass-cheers"></i> Drinks</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-item-title">Buttermilk</div><div class="menu-price">₹20</div></div>
+      <div class="menu-card"><div class="menu-item-title">Lassi</div><div class="menu-price">₹40</div></div>
+      <div class="menu-card"><div class="menu-item-title">Tea</div><div class="menu-price">₹15</div></div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="container" data-aos="fade-up">
+    <h2 class="section-title">Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="https://images.pexels.com/photos/674574/pexels-photo-674574.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Andhra meals" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Banana leaf thali" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Biryani" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.pexels.com/photos/3984316/pexels-photo-3984316.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Restaurant ambience" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.pexels.com/photos/7828805/pexels-photo-7828805.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Dining tables" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- Service Features -->
+  <section class="container" data-aos="fade-up">
+    <h2 class="section-title">Why Customers Love Our Restaurant</h2>
+    <div class="features-grid">
+      <div><div class="feature-icon"><i class="fas fa-utensils"></i></div><h4>Unlimited Meals</h4></div>
+      <div><div class="feature-icon"><i class="fas fa-fire"></i></div><h4>Freshly Cooked</h4></div>
+      <div><div class="feature-icon"><i class="fas fa-child"></i></div><h4>Family Friendly</h4></div>
+      <div><div class="feature-icon"><i class="fas fa-wallet"></i></div><h4>Affordable Prices</h4></div>
+      <div><div class="feature-icon"><i class="fas fa-clock"></i></div><h4>Quick Service</h4></div>
+    </div>
+  </section>
+
+  <!-- Location + Map -->
+  <section class="container" data-aos="fade-up">
+    <h2 class="section-title">Find Us</h2>
+    <div class="map-placeholder" style="width:100%; height:300px; border-radius: 42px; margin-bottom: 1rem;"></div>
+    <p style="font-weight: 500;"><i class="fas fa-map-marker-alt" style="color: #8B0000;"></i> Opp AMC Check Post, Main Road, Podili, Prakasam District, Andhra Pradesh 523240</p>
+    <a href="https://maps.google.com/?q=Opp+AMC+Check+Post+Main+Road+Podili+Prakasam+523240" class="btn btn-sm" style="margin-top: 1rem; background: var(--charcoal);"><i class="fas fa-location-arrow"></i> Get Directions</a>
+  </section>
+
+  <!-- Reviews -->
+  <section class="container" data-aos="fade-up">
+    <h2 class="section-title">Customer Reviews</h2>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="stars">★★★★★</div><p>Best place for authentic Andhra meals in Podili. Food tastes homemade and the unlimited meals are amazing.</p></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>Great food and friendly service. Perfect stop while traveling through Podili.</p></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>Affordable and delicious. One of the best local restaurants in town.</p></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container" data-aos="fade-up">
+    <div class="contact-row">
+      <div class="contact-info">
+        <h3 style="color: white;">Sri Lakshmi Sai Haritha Restaurant</h3>
+        <p><i class="fas fa-map-pin" style="color: var(--secondary);"></i> Opp AMC Check Post, Main Road Podili, Prakasam District 523240</p>
+        <p><i class="fas fa-phone-alt"></i> +91 94410 76646</p>
+        <p><i class="fas fa-clock"></i> Open Daily – Closes 11 PM</p>
+      </div>
+      <div class="contact-actions">
+        <a href="tel:+919441076646" class="btn" style="background: var(--primary);">Call Now</a>
+        <a href="https://wa.me/919441076646" class="btn" style="background: #25D366;">WhatsApp</a>
+        <a href="https://maps.google.com/?q=Opp+AMC+Check+Post+Main+Road+Podili+Prakasam+523240" class="btn" style="background: var(--charcoal);">Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Sri Lakshmi Sai Haritha</h4>
+        <p style="opacity: 0.8; margin: 1rem 0;">Authentic Andhra meals since 2015.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#">Home</a></p>
+        <p><a href="#menu">Menu</a></p>
+        <p><a href="#gallery">Gallery</a></p>
+        <p><a href="#contact">Contact</a></p>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fas fa-map-marked-alt"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="text-align: center; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1.5rem;">
+      <p>© 2026 Sri Lakshmi Sai Haritha Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts for AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true, offset: 60 });
+  </script>
+
+  <!-- lazy loading + performance ready -->
+</body>
+</html>
